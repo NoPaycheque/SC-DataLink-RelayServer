@@ -1,0 +1,52 @@
+# ---- Your settings and GROUP CODES - secrets, never commit ---------------------------------------------------------
+relay.json
+relay.tmp
+data/
+*.pem
+*.key
+.env
+.env.*
+
+# ---- Python / Node tooling -----------------------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+cloudflare-worker/node_modules/
+cloudflare-worker/.wrangler/
+cloudflare-worker/.dev.vars
+
+# ---- AI assistants and editors: local working notes, never published -------------------------------------------
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+GEMINI.md
+.claude/
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.codex/
+.continue/
+.github/copilot-instructions.md
+.vscode/
+.idea/
+*.code-workspace
+
+# ---- The app lives in its own repo (SC-DataLink) - nothing of it belongs here ------------------------------------
+app/
+dist/
+build/
+keys/
+release_out/
+*.spec
+*.exe
+branding/*.ico
+
+# ---- Personal / OS clutter -------------------------------------------------------------------------------------------
+Screenshot *.png
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store

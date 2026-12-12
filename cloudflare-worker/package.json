@@ -1,0 +1,13 @@
+{
+  "name": "sc-datalink-relay",
+  "private": true,
+  "version": "1.0.0",
+  "description": "SC DataLink relay on Cloudflare Workers (free plan)",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev --port 8787"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

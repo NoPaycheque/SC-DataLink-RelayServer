@@ -1,0 +1,3 @@
+# Linux / Raspberry Pi / Docker need LF line endings (shebang, systemd unit, Dockerfile); Windows batch needs CRLF.
+* text=auto eol=lf
+*.bat text eol=crlf

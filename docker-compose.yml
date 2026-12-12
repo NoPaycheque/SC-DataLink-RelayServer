@@ -1,0 +1,15 @@
+# mkdir -p data && sudo chown 10001 data      (the relay runs as user 10001 and keeps its settings there)
+# docker compose up -d        then:  docker compose logs relay      (shows your group's invite)
+# More groups:   docker compose exec relay python datalink_relay.py new-group
+# Invites:       docker compose exec relay python datalink_relay.py list
+services:
+  relay:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    volumes:
+      - ./data:/data
+    environment:
+      # The address your friends connect to (shown in invites), e.g. ws://203.0.113.7:8787 or wss://relay.example.com
+      DATALINK_RELAY_PUBLIC_URL: ""

@@ -1,0 +1,25 @@
+# systemd service: starts the relay at boot and restarts it if it stops (Linux / Raspberry Pi OS).
+# Install (see docs/linux-and-raspberry-pi.md):
+#   sudo cp deploy/sc-datalink-relay.service /etc/systemd/system/
+#   sudo systemctl daemon-reload && sudo systemctl enable --now sc-datalink-relay
+#   journalctl -u sc-datalink-relay -f          (logs, including the invite on first start)
+[Unit]
+Description=SC DataLink relay server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=datalinkrelay
+WorkingDirectory=/opt/sc-datalink-relay
+ExecStart=/usr/bin/python3 /opt/sc-datalink-relay/datalink_relay.py --config /opt/sc-datalink-relay/relay.json run
+Restart=always
+RestartSec=5
+# hardening: the relay needs nothing but its own folder and the network
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/sc-datalink-relay
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
