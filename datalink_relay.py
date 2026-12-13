@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # Copyright 2026 PartialLaugh - https://github.com/NoPaycheque/SC-DataLink-RelayServer
 # SPDX-License-Identifier: Apache-2.0   (see LICENSE and NOTICE in the repository)
-"""SC DataLink relay server - host shared ESP for your own group(s) on any machine.
+"""SC DataLink relay server - host shared sightings for your own group(s) on any machine.
 
 Runs anywhere Python 3.8+ runs (Windows, Linux, macOS, Raspberry Pi). One file, Python standard library only -
 nothing to pip install.

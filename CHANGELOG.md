@@ -1,7 +1,7 @@
 # Changelog
 
 ## [0.2.0] - 2026-12-12
-First public release. Groups can host shared ESP for SC DataLink 0.15.0 and newer on their own hardware.
+First public release. Groups can host shared sightings for SC DataLink 0.15.0 and newer on their own hardware.
 
 ### Added
 - **`datalink_relay.py`:** one file, Python standard library only. It runs on Windows, Linux, macOS and Raspberry Pi.

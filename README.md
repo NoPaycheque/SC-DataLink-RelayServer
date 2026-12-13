@@ -2,7 +2,7 @@
 
 # SC DataLink Relay Server
 
-Host **shared ESP** for your own Star Citizen group on your own machine. This is the companion to the [SC DataLink](https://github.com/NoPaycheque/SC-DataLink) app.
+Host **shared sightings** for your own Star Citizen group on your own machine. This is the companion to the [SC DataLink](https://github.com/NoPaycheque/SC-DataLink) app.
 
 Your group's apps connect to your relay. The relay passes their messages to each other: who's around, who's hostile, who died where. It runs on anything with Python 3.8+: a Raspberry Pi, a Linux box or VPS, a NAS with Docker, a Windows or Mac PC. It's **one file** and needs nothing installed beyond Python.
 
